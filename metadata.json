@@ -1,0 +1,7 @@
+{
+  "name": "StreetSight",
+  "description": "A multimodal scene describer that detects objects, counts people, and summarizes street scenes using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
